@@ -1,0 +1,15 @@
+# Render.com deployment config
+# Commit this file to your GitHub repo.
+# Render reads it automatically to set up the service.
+
+services:
+  - type: web
+    name: fastapi-m73
+    runtime: docker             # use the Dockerfile in this folder
+    plan: free                  # free tier (spins down after 15min inactivity)
+    healthCheckPath: /health    # Render pings this to confirm deploy succeeded
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_NAME
+        value: fastapi-m73
