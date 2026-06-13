@@ -71,6 +71,7 @@ def health():
         "status": "ok",
         "env":    APP_ENV,
         "app":    APP_NAME,
+        "version": "1.1",
         "uptime": f"{uptime_seconds}s",
     }
 
